@@ -43,6 +43,23 @@ Traditional static server setups either over-provision (wasteful cost) or under-
 ---
 
 ## 🏗️ Architecture Diagram
+
+Internet
+    │
+    ▼
+[AWS WAF]
+    │
+    ▼
+[Application Load Balancer]  ← SSL/TLS termination (ACM)
+    │
+    ├──▶ EC2 Instance 1 (AZ-1)
+    ├──▶ EC2 Instance 2 (AZ-2)   ← Auto Scaling Group (min: 2, max: 6)
+    └──▶ EC2 Instance N (AZ-N)
+              │
+              ▼
+         [CloudWatch Alarms]
+         CPU > 70% → Scale Out
+         CPU < 30% → Scale In
 ---
 
 ## ⚙️ How It Works
