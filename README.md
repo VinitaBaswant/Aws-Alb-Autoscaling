@@ -8,6 +8,8 @@
 
 This project implements a **highly resilient AWS cloud architecture** that automatically scales compute resources based on real-time traffic demand. It combines an **Application Load Balancer (ALB)** with an **Auto Scaling Group (ASG)** to ensure zero downtime, optimized cost, and consistent performance during traffic spikes.
 
+Project Link: 
+https://www.linkedin.com/posts/vinita-baswant_aws-cloudcomputing-autoscaling-activity-7308332718847614976-4-OF?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABpjHZ8B7Eh242YS93_LEpx-FHEw0zNv9ns
 ---
 
 ## 🎯 Problem Statement
